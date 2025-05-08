@@ -67,7 +67,7 @@ A de novo assembly of the *E. faecium* genome using Canu on PacBio CLR reads was
 
 ---
 
-#### 1.3 Overall Discussion
+#### 1.3 Discussion
 
 - **Contiguity:** One major contig of ~2.76 Mb covers ~88 % of the genome (NG50 = 2.76 Mb; L50 = 1).  
 - **Completeness:** BUSCO reports 98.4 % complete genes with zero missing orthologs, indicating excellent recovery of core genes.  
