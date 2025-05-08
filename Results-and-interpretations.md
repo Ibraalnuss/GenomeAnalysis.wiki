@@ -42,7 +42,7 @@ A de novo assembly of the *E. faecium* genome using Canu on PacBio CLR reads was
 | N50                       | 2,763,567 bp     |
 | L50                       | 1                |
 
-**Discussion:**
+**Interpretation:**
 - **Low contig count (9):** Highly contiguous assembly with minimal fragmentation.  
 - **High N50 and largest contig (2.76 Mb):** A single contig accounts for at least half of the total genome length.  
 - **Total length (3.14 Mb) and GC content (37.79 %):** Matches expected genome size and base-composition for this species.
@@ -60,7 +60,7 @@ A de novo assembly of the *E. faecium* genome using Canu on PacBio CLR reads was
 | **Missing BUSCOs (M)**              | 0     | 0.0 %           |
 | **Total BUSCO groups searched (n)** | 124   | 100 %           |
 
-**Discussion:**
+**Interpretation:**
 - **High completeness (98.4 %):** Near-complete reconstruction of conserved, single-copy bacterial genes.  
 - **Low duplication (1.6 %):** Minimal artifact or paralog collapse.  
 - **Fragmented (1.6 %); Missing (0 %):** Only two orthologs are partial, none missing—an excellent de novo assembly.
