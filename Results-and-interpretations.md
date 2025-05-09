@@ -82,10 +82,9 @@ Prokka was used as an all-in-one, rapid pipeline that predicts genomic features,
 | Feature                       | Count |
 | ----------------------------- | ----- |
 | CDS (protein-coding genes)    | 3,118 |
-| tRNA                          | 55    |
-| rRNA                          | 15    |
+| tRNA                          | 70    |
+| rRNA                          | 18    |
 | tmRNA                         | 1     |
-| Other RNAs                    | 18    |
 | **Total features**            | **3,207** |
 
 ## 2.2 Interpretation
