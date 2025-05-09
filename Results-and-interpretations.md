@@ -100,7 +100,7 @@ Overall gene content mirrors that of medium-sized *Enterococcus* genomes, sugges
 
 ## 3. RNA-Seq Read Alignment & BAM Post-processing
 
-BWA was used to align the quality-filtered reads against the de novo *E. faecium* assembly, then Samtools was used to sort, index, and generate mapping statistics for each library. This ensures high-confidence placement of reads for downstream quantification and differential expression analysis.
+BWA was used to align the quality-filtered reads against the de novo *E. faecium* assembly, Samtools was then used to sort, index, and generate mapping statistics for each library. This ensures high-confidence placement of reads for downstream quantification and differential expression analysis.
 
 | Sample       | Total reads | Mapped reads | Mapping rate |
 | ------------ | ----------- | ------------ | ------------ |
@@ -113,7 +113,7 @@ BWA was used to align the quality-filtered reads against the de novo *E. faecium
 
 ## 3.2 Discussion
 
-- **High mapping rates (98–99 %):** Across all six libraries, indicating our de novo assembly captures nearly the entire *E. faecium* transcriptome under both rich-medium and serum conditions.  
+- **High mapping rates (98–99 %):** Across all six libraries, indicating that the de novo assembly captures nearly the entire *E. faecium* transcriptome under both rich-medium and serum conditions.  
 - **Low duplicate and supplementary alignment rates:** Suggest minimal library artifacts and a well-resolved reference.  
 - **Confidence for downstream analysis:** These statistics support accurate quantification (e.g., FeatureCounts) without significant bias from misaligned or contaminant reads.  
 
