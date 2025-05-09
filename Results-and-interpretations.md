@@ -34,8 +34,8 @@ A de novo assembly of the *E. faecium* genome using Canu on PacBio CLR reads was
 
 | Metric                    | Value            |
 | ------------------------- | ---------------- |
-| # contigs (≥0 bp)         | 9                |
-| # contigs (≥1,000 bp)     | 9                |
+| # contigs (≥0 bp)         | 8                |
+| # contigs (≥1,000 bp)     | 8                |
 | Total length (≥1,000 bp)  | 3,135,573 bp     |
 | Largest contig            | 2,763,567 bp     |
 | GC content                | 37.79 %          |
