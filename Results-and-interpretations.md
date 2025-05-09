@@ -63,7 +63,7 @@ A de novo assembly of the *E. faecium* genome using Canu on PacBio CLR reads was
 **Interpretation:**
 - **High completeness (98.4 %):** Near-complete reconstruction of conserved, single-copy bacterial genes.  
 - **Low duplication (1.6 %):** Minimal artifact or paralog collapse.  
-- **Fragmented (1.6 %); Missing (0 %):** Only two orthologs are partial, none missing—an excellent de novo assembly.
+- **Fragmented (1.6 %); Missing (0 %):** Only two orthologs are partial, none missing, an excellent de novo assembly.
 
 ---
 
