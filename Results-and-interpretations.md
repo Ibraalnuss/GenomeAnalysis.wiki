@@ -77,7 +77,7 @@ This high BUSCO score and QUAST’s large N50 validate that our assembly is both
 
 ## 2. Annotation
 
-Prokka was used as an all-in-one, rapid pipeline that predicts genomic features, CDS (via Prodigal), tRNAs/tmRNAs (Aragorn) and rRNAs (Barrnap)—then assigns names and functions by comparing against UniProt, Pfam and related databases.
+Prokka was used as an all-in-one, rapid pipeline that predicts genomic features, CDS (via Prodigal), tRNAs/tmRNAs (Aragorn) and rRNAs (Barrnap), then assigns names and functions by comparing against UniProt, Pfam and related databases.
 
 | Feature                       | Count |
 | ----------------------------- | ----- |
