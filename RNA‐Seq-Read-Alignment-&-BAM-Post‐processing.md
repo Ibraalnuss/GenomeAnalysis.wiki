@@ -13,6 +13,6 @@ BWA was used to align the quality-filtered reads against the de novo *E. faecium
 
 ## 3.2 Discussion
 
-- **High mapping rates (98–99 %):** Across all six libraries, indicating that the de novo assembly captures nearly the entire *E. faecium* transcriptome under both rich-medium and serum conditions.  
-- **Low duplicate and supplementary alignment rates:** Suggest minimal library artifacts and a well-resolved reference.  
-- **Confidence for downstream analysis:** These statistics support accurate quantification (FeatureCounts) without significant bias from misaligned or contaminant reads.  
+- High mapping rates (98–99 %) Across all six libraries, indicating that the de novo assembly captures nearly the entire *E. faecium* transcriptome under both rich-medium and serum conditions.  
+- Low duplicate and supplementary alignment rates suggest minimal library artifacts and a well-resolved reference.  
+- These statistics support accurate quantification (FeatureCounts) without significant bias from misaligned or contaminant reads.  
