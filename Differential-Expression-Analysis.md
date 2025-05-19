@@ -10,15 +10,14 @@ DESeq2 was used to identify genes whose expression changes significantly between
 | Down in Serum (log₂FC < –1)                         |   655 |
 
 ### 4.1.1 Interpretation
-- **41.3% (1,283/3,103) of genes** meet strict DE criteria (padj < 0.001 and |log₂FC| > 1), highlighting a robust core response.  
-- **Up/down balance:** 628 genes are upregulated and 655 downregulated in serum, indicating coordinated activation and repression programs.  
+- **41.3% (1,283/3,103) of genes** meet strict DE criteria (padj < 0.001 and |log₂FC| > 1), highlighting a good core response.  
+- **628 genes** are strongly up in serum (log₂FC > 1), and **655 genes** are strongly down (log₂FC < –1).  
 - **Focused candidate set:** These 1,283 genes represent the most confident DE hits for follow‑up functional studies.
 
 ![Volcano_plot_0 001](https://github.com/user-attachments/assets/1933f972-b0a7-485a-bd95-39d39dbdc5af)
 
 ### 4.1.2 Interpretation
 - Out of 3,103 genes tested after pre‑filtering, **1,283 genes (≈41%)** are “significant” (red).  
-- **628 genes** are strongly up in serum (log₂FC > 1), and **655 genes** are strongly down (log₂FC < –1).  
 - The roughly balanced “wings” of red points shows a bidirectional transcriptional response in serum.  
 - The highest points (very large –log₁₀ padj) most likely correspond to core metabolic genes with the most consistent expression changes.
 
