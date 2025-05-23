@@ -1,1 +1,1 @@
-Welcome to the GenomeAnalysis wiki!
+Welcome to the Genome Analysis wiki!
